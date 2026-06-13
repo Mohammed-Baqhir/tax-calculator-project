@@ -1,0 +1,12 @@
+{
+  "name": "tax-calculator",
+  "version": "1.0.0",
+  "description": "A simple tax calculator app with Jasmine unit tests.",
+  "main": "taxCalculator.js",
+  "scripts": {
+    "test": "jasmine"
+  },
+  "devDependencies": {
+    "jasmine": "^5.1.0"
+  }
+}

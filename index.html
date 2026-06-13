@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tax Calculator</title>
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Tax Calculator</h1>
+    <p class="subtitle">Calculate estimated tax and net income.</p>
+
+    <section class="card">
+      <label for="income">Annual Income</label>
+      <input id="income" type="number" placeholder="Enter income" />
+
+      <label for="rate">Tax Rate (%)</label>
+      <input id="rate" type="number" placeholder="Enter tax rate" />
+
+      <button id="calculateBtn">Calculate Tax</button>
+
+      <div class="result">
+        <p>Tax Amount: <strong id="taxAmount">₹0.00</strong></p>
+        <p>Net Income: <strong id="netIncome">₹0.00</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="taxCalculator.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
